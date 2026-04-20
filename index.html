@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Frontend App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Simple Frontend</h1>
+        <p>This is a basic frontend for my full-stack assignment.</p>
+
+        <button onclick="showMessage()">Click Me</button>
+
+        <h3 id="message"></h3>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerText =
+                "Frontend is working 🚀";
+        }
+    </script>
+
+</body>
+</html>
